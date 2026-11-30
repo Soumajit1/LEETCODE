@@ -33,6 +33,7 @@ here we include leetcode solution
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/Soumajit1/Leetcode001/tree/main/0118-pascals-triangle/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Math
@@ -54,6 +55,7 @@ here we include leetcode solution
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0190-reverse-bits](https://github.com/Soumajit1/Leetcode001/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Soumajit1/Leetcode001/tree/main/0191-number-of-1-bits/) | Easy |
 ## Bit Manipulation
@@ -83,6 +85,7 @@ here we include leetcode solution
 ## Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -91,5 +94,10 @@ here we include leetcode solution
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
