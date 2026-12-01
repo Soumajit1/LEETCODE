@@ -35,6 +35,7 @@ here we include leetcode solution
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/Soumajit1/Leetcode001/tree/main/0118-pascals-triangle/) | Easy |
+| [0136-single-number](https://github.com/Soumajit1/Leetcode001/tree/main/0136-single-number/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -61,6 +62,7 @@ here we include leetcode solution
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0136-single-number](https://github.com/Soumajit1/Leetcode001/tree/main/0136-single-number/) | Easy |
 | [0190-reverse-bits](https://github.com/Soumajit1/Leetcode001/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Soumajit1/Leetcode001/tree/main/0191-number-of-1-bits/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
