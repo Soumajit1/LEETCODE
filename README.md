@@ -13,6 +13,7 @@ here we include leetcode solution
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Soumajit1/Leetcode001/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -36,6 +37,7 @@ here we include leetcode solution
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/Soumajit1/Leetcode001/tree/main/0118-pascals-triangle/) | Easy |
 | [0136-single-number](https://github.com/Soumajit1/Leetcode001/tree/main/0136-single-number/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Math
 | Problem Name | Difficulty |
@@ -71,11 +73,13 @@ here we include leetcode solution
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -93,6 +97,7 @@ here we include leetcode solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
+| [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -102,6 +107,14 @@ here we include leetcode solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Union-Find
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 <!---LeetCode Topics End-->
 
 
