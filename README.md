@@ -10,6 +10,7 @@ here we include leetcode solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
+| [0058-length-of-last-word](https://github.com/Soumajit1/Leetcode001/tree/main/0058-length-of-last-word/) | Easy |
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 | [0290-word-pattern](https://github.com/Soumajit1/Leetcode001/tree/main/0290-word-pattern/) | Easy |
