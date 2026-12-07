@@ -36,6 +36,7 @@ here we include leetcode solution
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/Soumajit1/Leetcode001/tree/main/0039-combination-sum/) | Medium |
 | [0066-plus-one](https://github.com/Soumajit1/Leetcode001/tree/main/0066-plus-one/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/Soumajit1/Leetcode001/tree/main/0118-pascals-triangle/) | Easy |
@@ -92,6 +93,7 @@ here we include leetcode solution
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0039-combination-sum](https://github.com/Soumajit1/Leetcode001/tree/main/0039-combination-sum/) | Medium |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 ## Tree
 | Problem Name | Difficulty |
