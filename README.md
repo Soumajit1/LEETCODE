@@ -9,6 +9,7 @@ here we include leetcode solution
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Soumajit1/Leetcode001/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/Soumajit1/Leetcode001/tree/main/0058-length-of-last-word/) | Easy |
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
@@ -36,6 +37,7 @@ here we include leetcode solution
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Soumajit1/Leetcode001/tree/main/0014-longest-common-prefix/) | Easy |
 | [0039-combination-sum](https://github.com/Soumajit1/Leetcode001/tree/main/0039-combination-sum/) | Medium |
 | [0066-plus-one](https://github.com/Soumajit1/Leetcode001/tree/main/0066-plus-one/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
@@ -122,6 +124,10 @@ here we include leetcode solution
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/Soumajit1/Leetcode001/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
 
 
