@@ -9,6 +9,7 @@ here we include leetcode solution:
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
 | [0014-longest-common-prefix](https://github.com/Soumajit1/Leetcode001/tree/main/0014-longest-common-prefix/) | Easy |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0058-length-of-last-word](https://github.com/Soumajit1/Leetcode001/tree/main/0058-length-of-last-word/) | Easy |
@@ -48,6 +49,7 @@ here we include leetcode solution:
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
 | [0066-plus-one](https://github.com/Soumajit1/Leetcode001/tree/main/0066-plus-one/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Design
@@ -78,6 +80,7 @@ here we include leetcode solution:
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Soumajit1/Leetcode001/tree/main/0290-word-pattern/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
