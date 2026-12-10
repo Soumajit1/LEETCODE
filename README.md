@@ -40,6 +40,7 @@ here we include leetcode solution:
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Soumajit1/Leetcode001/tree/main/0014-longest-common-prefix/) | Easy |
 | [0039-combination-sum](https://github.com/Soumajit1/Leetcode001/tree/main/0039-combination-sum/) | Medium |
+| [0048-rotate-image](https://github.com/Soumajit1/Leetcode001/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/Soumajit1/Leetcode001/tree/main/0066-plus-one/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/Soumajit1/Leetcode001/tree/main/0118-pascals-triangle/) | Easy |
@@ -50,6 +51,7 @@ here we include leetcode solution:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
+| [0048-rotate-image](https://github.com/Soumajit1/Leetcode001/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/Soumajit1/Leetcode001/tree/main/0066-plus-one/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Design
@@ -131,6 +133,10 @@ here we include leetcode solution:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0014-longest-common-prefix](https://github.com/Soumajit1/Leetcode001/tree/main/0014-longest-common-prefix/) | Easy |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0048-rotate-image](https://github.com/Soumajit1/Leetcode001/tree/main/0048-rotate-image/) | Medium |
 <!---LeetCode Topics End-->
 
 
