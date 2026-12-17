@@ -19,6 +19,7 @@ here we include leetcode solution:
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 | [0290-word-pattern](https://github.com/Soumajit1/Leetcode001/tree/main/0290-word-pattern/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Soumajit1/Leetcode001/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Soumajit1/Leetcode001/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## String Matching
@@ -56,6 +57,7 @@ here we include leetcode solution:
 | [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
 | [0048-rotate-image](https://github.com/Soumajit1/Leetcode001/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/Soumajit1/Leetcode001/tree/main/0066-plus-one/) | Easy |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Soumajit1/Leetcode001/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -82,6 +84,7 @@ here we include leetcode solution:
 | [0190-reverse-bits](https://github.com/Soumajit1/Leetcode001/tree/main/0190-reverse-bits/) | Easy |
 | [0191-number-of-1-bits](https://github.com/Soumajit1/Leetcode001/tree/main/0191-number-of-1-bits/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Soumajit1/Leetcode001/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
