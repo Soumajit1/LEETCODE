@@ -7,6 +7,7 @@ here we include leetcode solution:
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0125-valid-palindrome](https://github.com/Soumajit1/Leetcode001/tree/main/0125-valid-palindrome/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -21,6 +22,7 @@ here we include leetcode solution:
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Soumajit1/Leetcode001/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Soumajit1/Leetcode001/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 ## String Matching
 | Problem Name | Difficulty |
@@ -51,6 +53,7 @@ here we include leetcode solution:
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Soumajit1/Leetcode001/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
