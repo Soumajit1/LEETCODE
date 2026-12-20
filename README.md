@@ -43,6 +43,7 @@ here we include leetcode solution:
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Soumajit1/Leetcode001/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/Soumajit1/Leetcode001/tree/main/0014-longest-common-prefix/) | Easy |
 | [0039-combination-sum](https://github.com/Soumajit1/Leetcode001/tree/main/0039-combination-sum/) | Medium |
 | [0048-rotate-image](https://github.com/Soumajit1/Leetcode001/tree/main/0048-rotate-image/) | Medium |
@@ -91,6 +92,7 @@ here we include leetcode solution:
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/Soumajit1/Leetcode001/tree/main/0001-two-sum/) | Easy |
 | [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Soumajit1/Leetcode001/tree/main/0290-word-pattern/) | Easy |
