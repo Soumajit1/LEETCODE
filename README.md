@@ -52,6 +52,7 @@ here we include leetcode solution:
 | [0118-pascals-triangle](https://github.com/Soumajit1/Leetcode001/tree/main/0118-pascals-triangle/) | Easy |
 | [0136-single-number](https://github.com/Soumajit1/Leetcode001/tree/main/0136-single-number/) | Easy |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Soumajit1/Leetcode001/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
+| [0228-summary-ranges](https://github.com/Soumajit1/Leetcode001/tree/main/0228-summary-ranges/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
