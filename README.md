@@ -120,12 +120,14 @@ here we include leetcode solution:
 | [0094-binary-tree-inorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0226-invert-binary-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0226-invert-binary-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Binary Tree
@@ -134,6 +136,7 @@ here we include leetcode solution:
 | [0094-binary-tree-inorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0226-invert-binary-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0226-invert-binary-tree/) | Easy |
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 ## Binary Search Tree
 | Problem Name | Difficulty |
@@ -143,6 +146,7 @@ here we include leetcode solution:
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/Soumajit1/Leetcode001/tree/main/0226-invert-binary-tree/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Union-Find
 | Problem Name | Difficulty |
