@@ -64,6 +64,7 @@ here we include leetcode solution:
 | [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
 | [0048-rotate-image](https://github.com/Soumajit1/Leetcode001/tree/main/0048-rotate-image/) | Medium |
 | [0066-plus-one](https://github.com/Soumajit1/Leetcode001/tree/main/0066-plus-one/) | Easy |
+| [0263-ugly-number](https://github.com/Soumajit1/Leetcode001/tree/main/0263-ugly-number/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Soumajit1/Leetcode001/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Design
