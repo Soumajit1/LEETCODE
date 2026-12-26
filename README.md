@@ -7,6 +7,7 @@ here we include leetcode solution:
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0125-valid-palindrome](https://github.com/Soumajit1/Leetcode001/tree/main/0125-valid-palindrome/) | Easy |
+| [0283-move-zeroes](https://github.com/Soumajit1/Leetcode001/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Soumajit1/Leetcode001/tree/main/0344-reverse-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String
@@ -55,6 +56,7 @@ here we include leetcode solution:
 | [0136-single-number](https://github.com/Soumajit1/Leetcode001/tree/main/0136-single-number/) | Easy |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Soumajit1/Leetcode001/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0228-summary-ranges](https://github.com/Soumajit1/Leetcode001/tree/main/0228-summary-ranges/) | Easy |
+| [0283-move-zeroes](https://github.com/Soumajit1/Leetcode001/tree/main/0283-move-zeroes/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
