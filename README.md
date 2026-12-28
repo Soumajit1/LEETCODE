@@ -7,6 +7,7 @@ here we include leetcode solution:
 | ------- | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0028-find-the-index-of-the-first-occurrence-in-a-string/) | Easy |
 | [0125-valid-palindrome](https://github.com/Soumajit1/Leetcode001/tree/main/0125-valid-palindrome/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/Soumajit1/Leetcode001/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Soumajit1/Leetcode001/tree/main/0344-reverse-string/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -171,10 +172,16 @@ here we include leetcode solution:
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0326-power-of-three](https://github.com/Soumajit1/Leetcode001/tree/main/0326-power-of-three/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
 <!---LeetCode Topics End-->
 
 
