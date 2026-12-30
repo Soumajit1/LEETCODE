@@ -23,6 +23,7 @@ here we include leetcode solution:
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 | [0290-word-pattern](https://github.com/Soumajit1/Leetcode001/tree/main/0290-word-pattern/) | Easy |
 | [0344-reverse-string](https://github.com/Soumajit1/Leetcode001/tree/main/0344-reverse-string/) | Easy |
+| [0383-ransom-note](https://github.com/Soumajit1/Leetcode001/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Soumajit1/Leetcode001/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
@@ -105,6 +106,7 @@ here we include leetcode solution:
 | [0012-integer-to-roman](https://github.com/Soumajit1/Leetcode001/tree/main/0012-integer-to-roman/) | Medium |
 | [0242-valid-anagram](https://github.com/Soumajit1/Leetcode001/tree/main/0242-valid-anagram/) | Easy |
 | [0290-word-pattern](https://github.com/Soumajit1/Leetcode001/tree/main/0290-word-pattern/) | Easy |
+| [0383-ransom-note](https://github.com/Soumajit1/Leetcode001/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 ## Sorting
@@ -183,6 +185,10 @@ here we include leetcode solution:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0383-ransom-note](https://github.com/Soumajit1/Leetcode001/tree/main/0383-ransom-note/) | Easy |
 <!---LeetCode Topics End-->
 
 
