@@ -10,6 +10,7 @@ here we include leetcode solution:
 | [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/Soumajit1/Leetcode001/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Soumajit1/Leetcode001/tree/main/0344-reverse-string/) | Easy |
+| [0392-is-subsequence](https://github.com/Soumajit1/Leetcode001/tree/main/0392-is-subsequence/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -25,6 +26,7 @@ here we include leetcode solution:
 | [0344-reverse-string](https://github.com/Soumajit1/Leetcode001/tree/main/0344-reverse-string/) | Easy |
 | [0383-ransom-note](https://github.com/Soumajit1/Leetcode001/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
+| [0392-is-subsequence](https://github.com/Soumajit1/Leetcode001/tree/main/0392-is-subsequence/) | Easy |
 | [0405-convert-a-number-to-hexadecimal](https://github.com/Soumajit1/Leetcode001/tree/main/0405-convert-a-number-to-hexadecimal/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/Soumajit1/Leetcode001/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
@@ -119,6 +121,7 @@ here we include leetcode solution:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0118-pascals-triangle](https://github.com/Soumajit1/Leetcode001/tree/main/0118-pascals-triangle/) | Easy |
+| [0392-is-subsequence](https://github.com/Soumajit1/Leetcode001/tree/main/0392-is-subsequence/) | Easy |
 ## Backtracking
 | Problem Name | Difficulty |
 | ------- | ------- |
