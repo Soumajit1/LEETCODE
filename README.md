@@ -78,6 +78,7 @@ here we include leetcode solution:
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Soumajit1/Leetcode001/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [1352-product-of-the-last-k-numbers](https://github.com/Soumajit1/Leetcode001/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 ## Data Stream
 | Problem Name | Difficulty |
@@ -178,6 +179,7 @@ here we include leetcode solution:
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0144-binary-tree-preorder-traversal](https://github.com/Soumajit1/Leetcode001/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
+| [0225-implement-stack-using-queues](https://github.com/Soumajit1/Leetcode001/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
@@ -192,6 +194,10 @@ here we include leetcode solution:
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/Soumajit1/Leetcode001/tree/main/0383-ransom-note/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0225-implement-stack-using-queues](https://github.com/Soumajit1/Leetcode001/tree/main/0225-implement-stack-using-queues/) | Easy |
 <!---LeetCode Topics End-->
 
 
