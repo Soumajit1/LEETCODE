@@ -10,6 +10,7 @@ here we include leetcode solution:
 | [0234-palindrome-linked-list](https://github.com/Soumajit1/Leetcode001/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/Soumajit1/Leetcode001/tree/main/0283-move-zeroes/) | Easy |
 | [0344-reverse-string](https://github.com/Soumajit1/Leetcode001/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/Soumajit1/Leetcode001/tree/main/0392-is-subsequence/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Soumajit1/Leetcode001/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String
@@ -24,6 +25,7 @@ here we include leetcode solution:
 | [0257-binary-tree-paths](https://github.com/Soumajit1/Leetcode001/tree/main/0257-binary-tree-paths/) | Easy |
 | [0290-word-pattern](https://github.com/Soumajit1/Leetcode001/tree/main/0290-word-pattern/) | Easy |
 | [0344-reverse-string](https://github.com/Soumajit1/Leetcode001/tree/main/0344-reverse-string/) | Easy |
+| [0345-reverse-vowels-of-a-string](https://github.com/Soumajit1/Leetcode001/tree/main/0345-reverse-vowels-of-a-string/) | Easy |
 | [0383-ransom-note](https://github.com/Soumajit1/Leetcode001/tree/main/0383-ransom-note/) | Easy |
 | [0389-find-the-difference](https://github.com/Soumajit1/Leetcode001/tree/main/0389-find-the-difference/) | Easy |
 | [0392-is-subsequence](https://github.com/Soumajit1/Leetcode001/tree/main/0392-is-subsequence/) | Easy |
